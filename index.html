@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1713">
+<title>Караоке наоборот</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="brand"><span class="brand-icon" aria-hidden="true">◀◀</span> Караоке наоборот</div>
+    <span class="meta" id="game-format">Караоке</span>
+  </header>
+  <main>
+    <div class="studio">
+      <section class="control" id="screen" aria-labelledby="heading"></section>
+      <div class="art" id="art" aria-hidden="true"></div>
+    </div>
+  </main>
+  <footer><span>Записи обрабатываются в этой вкладке. При перезагрузке игра сбрасывается.</span></footer>
+</div>
+
+<script defer src="./audio.js"></script>
+<script defer src="./game.js"></script>
+<script defer src="./screens.js"></script>
+</body>
+</html>
